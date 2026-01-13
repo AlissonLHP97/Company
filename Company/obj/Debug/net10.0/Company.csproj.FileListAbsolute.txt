@@ -1,0 +1,14 @@
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\bin\Debug\net10.0\Company.exe
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\bin\Debug\net10.0\Company.deps.json
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\bin\Debug\net10.0\Company.runtimeconfig.json
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\bin\Debug\net10.0\Company.dll
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\bin\Debug\net10.0\Company.pdb
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\obj\Debug\net10.0\Company.GeneratedMSBuildEditorConfig.editorconfig
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\obj\Debug\net10.0\Company.AssemblyInfoInputs.cache
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\obj\Debug\net10.0\Company.AssemblyInfo.cs
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\obj\Debug\net10.0\Company.csproj.CoreCompileInputs.cache
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\obj\Debug\net10.0\Company.dll
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\obj\Debug\net10.0\refint\Company.dll
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\obj\Debug\net10.0\Company.pdb
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\obj\Debug\net10.0\Company.genruntimeconfig.cache
+D:\Alisson\Documents\Programação\Back_End\C_Sharp\Udemy\C#CompletoPOO\Intermediario\ExerciciosResolvido\Empresa\Empresa\obj\Debug\net10.0\ref\Company.dll
